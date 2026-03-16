@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.quiz-container{
+    width:450px;
+    background:rgba(255,255,255,0.95);
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+    text-align:center;
+    transition:0.4s;
+}
+
+.quiz-container:hover{
+    transform:translateY(-5px);
+}
+
+h1{
+    color:#333;
+    margin-bottom:25px;
+    font-size:28px;
+}
+
+#question{
+    margin-bottom:20px;
+    color:#444;
+}
+
+.options label{
+    display:block;
+    margin:12px 0;
+    padding:12px;
+    border-radius:8px;
+    background:#f5f6fa;
+    cursor:pointer;
+    transition:0.3s;
+    font-size:15px;
+}
+
+.options label:hover{
+    background:#e0e7ff;
+    transform:scale(1.02);
+}
+
+.options input{
+    margin-right:10px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    background:linear-gradient(45deg,#667eea,#5a67d8);
+    color:white;
+    transition:0.3s;
+}
+
+button:hover{
+    background:linear-gradient(45deg,#5a67d8,#434190);
+    transform:scale(1.05);
+}
+
+#submitBtn{
+    background:linear-gradient(45deg,#00c853,#00e676);
+}
+
+#submitBtn:hover{
+    background:linear-gradient(45deg,#00b248,#00c853);
+}
+
+#result{
+    margin-top:20px;
+}
+
+#score{
+    font-size:22px;
+    color:#333;
+    margin-bottom:15px;
+}
+
+.hidden{
+    display:none;
+}
